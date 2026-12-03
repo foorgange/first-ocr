@@ -37,7 +37,7 @@
 安装 Python 依赖：
 
 ```bash
-python -m pip install pillow pytesseract
+python -m pip install -r requirements.txt
 ```
 
 验证 Tesseract 与语言包：
@@ -70,7 +70,7 @@ pytesseract.pytesseract.tesseract_cmd = r'<完整路径>\tesseract.exe'
    python ocr.py
    ```
 
-4. 查看终端输出。当前脚本会先打印 `Recognized text:` 前缀，再打印一次原始识别文本。
+4. 查看终端输出。脚本会打印一次带 `Recognized text:` 前缀的识别文本。
 
 示例输入图片：
 
@@ -82,8 +82,9 @@ pytesseract.pytesseract.tesseract_cmd = r'<完整路径>\tesseract.exe'
 
 ```text
 first-ocr/
-├── ocr.py     # OCR 识别脚本
-├── ocr.png    # 示例输入图片
+├── ocr.py              # OCR 识别脚本
+├── ocr.png             # 示例输入图片
+├── requirements.txt    # Python 依赖
 └── README.md
 ```
 
